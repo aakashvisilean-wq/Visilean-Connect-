@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" fill="none">
+  <!-- VisiLean geometric mark — traced from brand asset -->
+  <!-- Dark navy plane (left, behind) -->
+  <polygon points="0,64 345,64 345,507 0,507" fill="#1a3a5c"/>
+  <!-- Light blue folded ribbon (right, in front) -->
+  <polygon points="270,0 495,0 345,255 640,507 400,507 345,255" fill="#94b3cc"/>
+  <!-- Dark overlap region — upper intersection -->
+  <polygon points="270,64 345,64 345,255" fill="#1a3a5c" opacity="0.85"/>
+  <!-- Dark overlap region — lower intersection -->
+  <polygon points="345,255 345,507 400,507" fill="#1a3a5c" opacity="0.85"/>
+</svg>

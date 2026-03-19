@@ -1,0 +1,507 @@
+/* ─── Chakra UI Design System Tokens ─── */
+/* Reference: https://www.chakra-ui.com/docs/theming */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  /* Chakra Gray Scale (Zinc) */
+  --ck-gray-50: #fafafa;
+  --ck-gray-100: #f4f4f5;
+  --ck-gray-200: #e4e4e7;
+  --ck-gray-300: #d4d4d8;
+  --ck-gray-400: #a1a1aa;
+  --ck-gray-500: #71717a;
+  --ck-gray-600: #52525b;
+  --ck-gray-700: #3f3f46;
+  --ck-gray-800: #27272a;
+  --ck-gray-900: #18181b;
+  --ck-gray-950: #111111;
+
+  /* Primary Blue Scale */
+  --ck-blue-50: #eff6ff;
+  --ck-blue-100: #dbeafe;
+  --ck-blue-200: #bfdbfe;
+  --ck-blue-300: #a3cfff;
+  --ck-blue-400: #60a5fa;
+  --ck-blue-500: #3b82f6;
+  --ck-blue-600: #2563eb;
+  --ck-blue-700: #173da6;
+  --ck-blue-800: #1a3478;
+  --ck-blue-900: #14204a;
+
+  /* Teal Accent */
+  --ck-teal-50: #f0fdfa;
+  --ck-teal-500: #14b8a6;
+  --ck-teal-600: #0d9488;
+
+  /* Support / Semantic Colors */
+  --ck-red-500: #ef4444;
+  --ck-red-600: #dc2626;
+  --ck-red-50: #fef2f2;
+  --ck-green-500: #22c55e;
+  --ck-green-600: #16a34a;
+  --ck-green-50: #f0fdf4;
+  --ck-orange-500: #f97316;
+  --ck-orange-50: #fff7ed;
+  --ck-yellow-500: #eab308;
+  --ck-yellow-50: #fefce8;
+
+  /* Semantic Tokens */
+  --ck-bg: #ffffff;
+  --ck-bg-hover: var(--ck-gray-50);
+  --ck-bg-subtle: var(--ck-gray-50);
+  --ck-bg-muted: var(--ck-gray-100);
+  --ck-bg-surface: #ffffff;
+  --ck-field: var(--ck-gray-50);
+  --ck-border: var(--ck-gray-200);
+  --ck-border-strong: var(--ck-gray-300);
+  --ck-text: var(--ck-gray-900);
+  --ck-text-secondary: var(--ck-gray-600);
+  --ck-text-muted: var(--ck-gray-500);
+  --ck-text-placeholder: var(--ck-gray-400);
+  --ck-text-on-color: #ffffff;
+  --ck-link: var(--ck-blue-600);
+  --ck-focus: var(--ck-blue-500);
+  --ck-interactive: var(--ck-blue-600);
+  --ck-icon: var(--ck-gray-900);
+  --ck-icon-secondary: var(--ck-gray-500);
+
+  /* Chakra Radii */
+  --ck-radius-sm: 0.25rem;   /* 4px */
+  --ck-radius-md: 0.375rem;  /* 6px */
+  --ck-radius-lg: 0.5rem;    /* 8px */
+  --ck-radius-xl: 0.75rem;   /* 12px */
+  --ck-radius-2xl: 1rem;     /* 16px */
+  --ck-radius-full: 9999px;
+
+  /* Chakra Spacing (4px base unit) */
+  --ck-space-1: 0.25rem;   /* 4px */
+  --ck-space-2: 0.5rem;    /* 8px */
+  --ck-space-3: 0.75rem;   /* 12px */
+  --ck-space-4: 1rem;      /* 16px */
+  --ck-space-5: 1.25rem;   /* 20px */
+  --ck-space-6: 1.5rem;    /* 24px */
+  --ck-space-8: 2rem;      /* 32px */
+  --ck-space-10: 2.5rem;   /* 40px */
+  --ck-space-12: 3rem;     /* 48px */
+
+  /* Layout */
+  --ck-header-height: 56px;
+  --ck-side-nav-width: 256px;
+  --ck-side-nav-collapsed: 56px;
+
+  /* Chakra Shadows (light mode) */
+  --ck-shadow-xs: 0px 1px 2px rgba(0, 0, 0, 0.1), 0px 0px 1px rgba(0, 0, 0, 0.2);
+  --ck-shadow-sm: 0px 2px 4px rgba(0, 0, 0, 0.1), 0px 0px 1px rgba(0, 0, 0, 0.3);
+  --ck-shadow-md: 0px 4px 8px rgba(0, 0, 0, 0.1), 0px 0px 1px rgba(0, 0, 0, 0.3);
+  --ck-shadow-lg: 0px 8px 16px rgba(0, 0, 0, 0.1), 0px 0px 1px rgba(0, 0, 0, 0.3);
+  --ck-shadow-xl: 0px 16px 24px rgba(0, 0, 0, 0.1), 0px 0px 1px rgba(0, 0, 0, 0.3);
+
+  /* ── Backward-compatible aliases (cds → ck) ── */
+  --cds-gray-10: var(--ck-gray-100);
+  --cds-gray-10-hover: var(--ck-gray-200);
+  --cds-gray-20: var(--ck-gray-200);
+  --cds-gray-30: var(--ck-gray-300);
+  --cds-gray-40: var(--ck-gray-400);
+  --cds-gray-50: var(--ck-gray-500);
+  --cds-gray-60: var(--ck-gray-600);
+  --cds-gray-70: var(--ck-gray-700);
+  --cds-gray-80: var(--ck-gray-800);
+  --cds-gray-90: var(--ck-gray-900);
+  --cds-gray-100: var(--ck-gray-950);
+  --cds-blue-10: var(--ck-blue-50);
+  --cds-blue-20: var(--ck-blue-100);
+  --cds-blue-30: var(--ck-blue-200);
+  --cds-blue-40: var(--ck-blue-400);
+  --cds-blue-50: var(--ck-blue-500);
+  --cds-blue-60: var(--ck-blue-600);
+  --cds-blue-70: var(--ck-blue-700);
+  --cds-blue-80: var(--ck-blue-800);
+  --cds-blue-90: var(--ck-blue-900);
+  --cds-support-error: var(--ck-red-600);
+  --cds-support-success: var(--ck-green-600);
+  --cds-support-warning: var(--ck-orange-500);
+  --cds-support-info: var(--ck-blue-600);
+  --cds-support-error-bg: var(--ck-red-50);
+  --cds-support-success-bg: var(--ck-green-50);
+  --cds-support-warning-bg: var(--ck-yellow-50);
+  --cds-support-info-bg: var(--ck-blue-50);
+  --cds-background: var(--ck-bg);
+  --cds-background-hover: var(--ck-bg-hover);
+  --cds-layer-01: var(--ck-bg-subtle);
+  --cds-layer-02: var(--ck-bg-surface);
+  --cds-layer-hover: var(--ck-gray-100);
+  --cds-field-01: var(--ck-field);
+  --cds-field-02: var(--ck-bg-surface);
+  --cds-border-subtle: var(--ck-border);
+  --cds-border-strong: var(--ck-border-strong);
+  --cds-text-primary: var(--ck-text);
+  --cds-text-secondary: var(--ck-text-secondary);
+  --cds-text-placeholder: var(--ck-text-placeholder);
+  --cds-text-on-color: var(--ck-text-on-color);
+  --cds-link-primary: var(--ck-link);
+  --cds-focus: var(--ck-focus);
+  --cds-interactive: var(--ck-interactive);
+  --cds-icon-primary: var(--ck-icon);
+  --cds-icon-secondary: var(--ck-icon-secondary);
+  --cds-shadow-sm: var(--ck-shadow-sm);
+  --cds-shadow-md: var(--ck-shadow-md);
+  --cds-shadow-lg: var(--ck-shadow-lg);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--ck-bg-subtle);
+  color: var(--ck-text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ─── Chakra-Style Ant Design Overrides ─── */
+
+/* Cards — Rounded, soft shadow, clean border */
+.ant-card {
+  border-radius: var(--ck-radius-xl) !important;
+  border-color: var(--ck-border) !important;
+  background: var(--ck-bg-surface) !important;
+  overflow: hidden;
+}
+
+.ant-card-hoverable:hover {
+  box-shadow: var(--ck-shadow-md) !important;
+  border-color: var(--ck-border-strong) !important;
+}
+
+.ant-card-head {
+  border-bottom-color: var(--ck-border) !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  min-height: 44px !important;
+}
+
+/* Tags — Rounded pill */
+.ant-tag {
+  border-radius: var(--ck-radius-full) !important;
+  font-size: 12px !important;
+  line-height: 20px !important;
+  font-weight: 500 !important;
+}
+
+/* Buttons — Rounded, medium weight */
+.ant-btn {
+  border-radius: var(--ck-radius-lg) !important;
+  font-weight: 500 !important;
+  font-family: "Inter", sans-serif !important;
+  transition: all 0.2s ease !important;
+}
+
+.ant-btn-primary {
+  background: var(--ck-blue-600) !important;
+  border-color: transparent !important;
+  box-shadow: var(--ck-shadow-xs) !important;
+}
+
+.ant-btn-primary:hover {
+  background: var(--ck-blue-700) !important;
+  box-shadow: var(--ck-shadow-sm) !important;
+}
+
+.ant-btn-default {
+  border-color: var(--ck-border-strong) !important;
+  color: var(--ck-text) !important;
+}
+
+.ant-btn-default:hover {
+  border-color: var(--ck-blue-600) !important;
+  color: var(--ck-blue-600) !important;
+}
+
+/* Inputs — Rounded, subtle background */
+.ant-input,
+.ant-input-affix-wrapper {
+  border-radius: var(--ck-radius-lg) !important;
+  background: var(--ck-bg-surface) !important;
+  border-color: var(--ck-border) !important;
+  transition: all 0.2s ease !important;
+}
+
+.ant-input:hover,
+.ant-input-affix-wrapper:hover {
+  border-color: var(--ck-border-strong) !important;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+  border-color: var(--ck-focus) !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15) !important;
+}
+
+.ant-select-selector {
+  border-radius: var(--ck-radius-lg) !important;
+  background: var(--ck-bg-surface) !important;
+  border-color: var(--ck-border) !important;
+  transition: all 0.2s ease !important;
+}
+
+.ant-select-selector:hover {
+  border-color: var(--ck-border-strong) !important;
+}
+
+.ant-select-focused .ant-select-selector {
+  border-color: var(--ck-focus) !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15) !important;
+}
+
+/* Search inputs */
+.ant-input-search .ant-input-affix-wrapper {
+  border-radius: var(--ck-radius-lg) 0 0 var(--ck-radius-lg) !important;
+}
+
+.ant-input-search .ant-input-search-button {
+  border-radius: 0 var(--ck-radius-lg) var(--ck-radius-lg) 0 !important;
+}
+
+/* Modal — Rounded, clean */
+.ant-modal-content {
+  border-radius: var(--ck-radius-2xl) !important;
+  padding: 24px !important;
+  box-shadow: var(--ck-shadow-xl) !important;
+}
+
+.ant-modal-header {
+  border-bottom: 1px solid var(--ck-border) !important;
+}
+
+/* Table — Clean, rounded container */
+.ant-table {
+  border-radius: var(--ck-radius-xl) !important;
+  overflow: hidden;
+}
+
+.ant-table-thead > tr > th {
+  background: var(--ck-bg-subtle) !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: var(--ck-text-secondary) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  border-bottom: 1px solid var(--ck-border) !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: var(--ck-bg-hover) !important;
+}
+
+.ant-table-tbody > tr > td {
+  border-bottom: 1px solid var(--ck-border) !important;
+}
+
+/* Badge — Rounded */
+.ant-badge-count {
+  border-radius: var(--ck-radius-full) !important;
+  font-weight: 600 !important;
+  font-size: 11px !important;
+  box-shadow: 0 0 0 2px var(--ck-bg-surface) !important;
+}
+
+/* Menu — Side navigation with rounded active state */
+.ant-menu-item {
+  border-radius: var(--ck-radius-lg) !important;
+  margin: 2px 8px !important;
+  padding-left: 12px !important;
+  transition: all 0.15s ease !important;
+}
+
+.ant-menu-item-selected {
+  background: var(--ck-blue-50) !important;
+  color: var(--ck-blue-600) !important;
+  font-weight: 600 !important;
+}
+
+.ant-menu-item:hover {
+  background: var(--ck-bg-hover) !important;
+}
+
+/* Segmented — Rounded toggle */
+.ant-segmented {
+  border-radius: var(--ck-radius-lg) !important;
+  background: var(--ck-bg-muted) !important;
+  padding: 2px !important;
+}
+
+.ant-segmented-item-selected {
+  border-radius: var(--ck-radius-md) !important;
+  box-shadow: var(--ck-shadow-xs) !important;
+}
+
+/* Progress */
+.ant-progress-circle .ant-progress-text {
+  font-weight: 600 !important;
+  font-family: "Inter", sans-serif !important;
+}
+
+/* Timeline — Accent */
+.ant-timeline-item-head-blue {
+  border-color: var(--ck-blue-600) !important;
+}
+
+/* Dropdown & Popover — Rounded, elevated */
+.ant-dropdown-menu {
+  border-radius: var(--ck-radius-xl) !important;
+  box-shadow: var(--ck-shadow-lg) !important;
+  padding: 4px !important;
+}
+
+.ant-dropdown-menu-item {
+  border-radius: var(--ck-radius-md) !important;
+}
+
+.ant-popover-inner {
+  border-radius: var(--ck-radius-xl) !important;
+  box-shadow: var(--ck-shadow-lg) !important;
+}
+
+/* Select dropdown */
+.ant-select-dropdown {
+  border-radius: var(--ck-radius-xl) !important;
+  box-shadow: var(--ck-shadow-lg) !important;
+  padding: 4px !important;
+}
+
+.ant-select-item {
+  border-radius: var(--ck-radius-md) !important;
+}
+
+/* Alert — Rounded, left accent */
+.ant-alert {
+  border-radius: var(--ck-radius-lg) !important;
+  border-left-width: 4px !important;
+}
+
+/* Statistic */
+.ant-statistic-title {
+  font-size: 12px !important;
+  color: var(--ck-text-muted) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.3px !important;
+}
+
+.ant-statistic-content {
+  font-family: "Inter", sans-serif !important;
+}
+
+/* Drawer — Rounded inner content */
+.ant-drawer-content {
+  border-radius: var(--ck-radius-2xl) 0 0 var(--ck-radius-2xl) !important;
+}
+
+/* Tabs — Clean rounded underline */
+.ant-tabs-tab {
+  border-radius: var(--ck-radius-md) var(--ck-radius-md) 0 0 !important;
+  transition: all 0.15s ease !important;
+}
+
+/* Pagination — Rounded */
+.ant-pagination-item {
+  border-radius: var(--ck-radius-md) !important;
+}
+
+.ant-pagination-item-active {
+  background: var(--ck-blue-50) !important;
+  border-color: var(--ck-blue-600) !important;
+}
+
+/* Popconfirm — Rounded */
+.ant-popconfirm .ant-btn {
+  border-radius: var(--ck-radius-lg) !important;
+}
+
+.ant-popconfirm-inner-content {
+  border-radius: var(--ck-radius-xl) !important;
+}
+
+/* Tree — Rounded selection */
+.ant-tree .ant-tree-node-content-wrapper:hover {
+  background: var(--ck-bg-hover) !important;
+  border-radius: var(--ck-radius-md) !important;
+}
+
+.ant-tree .ant-tree-node-selected {
+  background: var(--ck-blue-50) !important;
+  border-radius: var(--ck-radius-md) !important;
+}
+
+/* DatePicker — Rounded */
+.ant-picker {
+  border-radius: var(--ck-radius-lg) !important;
+}
+
+.ant-picker-dropdown .ant-picker-panel-container {
+  border-radius: var(--ck-radius-xl) !important;
+  box-shadow: var(--ck-shadow-lg) !important;
+}
+
+/* Scrollbar — Rounded, subtle */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ck-gray-300);
+  border-radius: var(--ck-radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ck-gray-400);
+}
+
+/* Header search — Dark background styling */
+.ant-layout-header .ant-input-search .ant-input-affix-wrapper {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+  color: #fff !important;
+  border-radius: var(--ck-radius-lg) !important;
+}
+
+.ant-layout-header .ant-input-search .ant-input-affix-wrapper .ant-input {
+  background: transparent !important;
+  color: #fff !important;
+}
+
+.ant-layout-header .ant-input-search .ant-input-affix-wrapper .ant-input::placeholder {
+  color: var(--ck-gray-400) !important;
+}
+
+.ant-layout-header .ant-input-search .ant-input-affix-wrapper .anticon {
+  color: var(--ck-gray-400) !important;
+}
+
+.ant-layout-header .ant-input-search .ant-input-affix-wrapper:focus,
+.ant-layout-header .ant-input-search .ant-input-affix-wrapper-focused {
+  background: rgba(255, 255, 255, 0.15) !important;
+  border-color: var(--ck-focus) !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* Focus visible — Chakra ring style */
+*:focus-visible {
+  outline: 2px solid var(--ck-focus) !important;
+  outline-offset: 2px !important;
+}

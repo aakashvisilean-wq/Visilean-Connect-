@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" fill="none">
+  <!-- VisiLean full color logo — traced from brand asset -->
+
+  <!-- Icon mark (scaled to fit left portion) -->
+  <g transform="translate(0,10) scale(0.41)">
+    <polygon points="0,64 345,64 345,507 0,507" fill="#1a3a5c"/>
+    <polygon points="270,0 495,0 345,255 640,507 400,507 345,255" fill="#94b3cc"/>
+    <polygon points="270,64 345,64 345,255" fill="#1a3a5c" opacity="0.85"/>
+    <polygon points="345,255 345,507 400,507" fill="#1a3a5c" opacity="0.85"/>
+  </g>
+
+  <!-- Wordmark: VISI (dark) + LEAN (light) -->
+  <text x="300" y="120" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="120" letter-spacing="6">
+    <tspan fill="#1a3a5c">VISI</tspan><tspan fill="#94b3cc">LEAN</tspan>
+  </text>
+
+  <!-- Divider line -->
+  <line x1="300" y1="145" x2="1050" y2="145" stroke="#1a3a5c" stroke-width="3"/>
+
+  <!-- Tagline -->
+  <text x="300" y="195" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="400" font-size="52" fill="#1a3a5c" letter-spacing="1">
+    Construction, simplified
+  </text>
+</svg>
